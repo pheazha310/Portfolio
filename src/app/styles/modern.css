@@ -410,6 +410,19 @@ html[data-theme='dark'] .bar {
   background-color: #e2e8f0;
 }
 
+.hero {
+  height: 100vh;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 5rem 0 2rem;
+  display: grid;
+  align-items: center;
+}
+
+.hero-social-links {
+  display: none;
+}
+
 html[data-theme='dark'] .certifications-section,
 html[data-theme='dark'] .volunteer-section,
 html[data-theme='dark'] .career-goals,
