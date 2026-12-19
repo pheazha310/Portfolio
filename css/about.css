@@ -1,5 +1,9 @@
 /* Page Hero */
 
+.about-page-hero {
+    padding-bottom: clamp(11rem, 18vh, 14rem);
+}
+
 .page-title {
     font-size: 3rem;
     margin-bottom: var(--space-sm);
@@ -330,7 +334,10 @@ html[data-theme='dark'] .about-photo {
 
 @media (max-width: 768px) {
     .page-hero {
-        padding: 130px 0 50px;
+        padding: 130px 0 70px;
+    }
+    .about-page-hero {
+        padding-bottom: 8rem;
     }
     .page-title {
         font-size: 2.5rem;

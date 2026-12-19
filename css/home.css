@@ -17,7 +17,7 @@
 
 .hero {
     position: relative;
-    padding: 170px 0 100px;
+    padding: clamp(9rem, 13vw, 11rem) 0 clamp(9rem, 13vw, 11rem);
     background: linear-gradient(180deg, #07122b 0%, #06142f 55%, #050f25 100%);
     overflow: hidden;
 }
@@ -390,7 +390,7 @@ html[data-theme='dark'] .my-photo {
 
 /* Sharpen the home page hierarchy while keeping the existing palette. */
 .hero {
-    padding: clamp(140px, 15vw, 190px) 0 clamp(72px, 9vw, 112px);
+    padding: clamp(140px, 15vw, 190px) 0 clamp(140px, 15vw, 190px);
     background:
         radial-gradient(ellipse at 78% 38%, rgba(37, 99, 235, 0.2), transparent 32%),
         linear-gradient(145deg, #07122b 0%, #0a1e43 55%, #07152e 100%);
@@ -583,7 +583,7 @@ html[data-theme='dark'] .cta-section {
     }
 
     .hero {
-        padding-top: 138px;
+        padding: 138px 0 138px;
     }
 
     .hero-description {
@@ -597,7 +597,7 @@ html[data-theme='dark'] .cta-section {
 
 @media (max-width: 600px) {
     .hero {
-        padding: 116px 0 64px;
+        padding: 116px 0 116px;
     }
 
     .hero-title {
@@ -650,7 +650,7 @@ html[data-theme='dark'] .cta-section {
 
 @media (max-width: 768px) {
     .hero {
-        padding: 140px 0 70px;
+        padding: 140px 0 140px;
     }
     .hero-title {
         font-size: 2.2rem;
@@ -688,7 +688,7 @@ html[data-theme='dark'] .cta-section {
 
 @media (max-width: 480px) {
     .hero {
-        padding: 110px 0 50px;
+        padding: 110px 0 110px;
     }
     .hero-title {
         font-size: 1.85rem;

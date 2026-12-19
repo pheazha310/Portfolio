@@ -254,7 +254,7 @@ h4 {
 }
 
 .flag-display[data-lang="en"] {
-    background-image: url('/image/flags/us.svg');
+    background-image: url('/image/flags/uk.svg');
 }
 
 .flag-display[data-lang="km"] {
@@ -341,7 +341,7 @@ h4 {
 }
 
 .language-option[data-lang="en"]::before {
-    background-image: url('/image/flags/us.svg');
+    background-image: url('/image/flags/uk.svg');
 }
 
 .language-option[data-lang="km"]::before {
@@ -915,7 +915,7 @@ html[data-theme='dark'] .navbar-scrolled {
 
 .page-hero {
     position: relative;
-    padding: 150px 0 60px;
+    padding: 150px 0 100px;
     background: linear-gradient(180deg, #07122b 0%, #06142f 55%, #050f25 100%);
     text-align: center;
     overflow: hidden;
@@ -949,13 +949,13 @@ html[data-theme='dark'] .navbar-scrolled {
 /* Responsive overrides */
 @media (max-width: 768px) {
     .page-hero {
-        padding: 120px 0 40px;
+        padding: 120px 0 60px;
     }
 }
 
 @media (max-width: 480px) {
     .page-hero {
-        padding: 100px 0 30px;
+        padding: 100px 0 50px;
     }
 }
 

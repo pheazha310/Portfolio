@@ -4,7 +4,7 @@
 /* Page Hero */
 
 .page-hero {
-    padding: 150px 0 60px;
+    padding: 150px 0 100px;
     background: linear-gradient(180deg, #07122b 0%, #06142f 55%, #050f25 100%);
     text-align: center;
     overflow: hidden;
@@ -340,7 +340,7 @@
 
 @media (max-width: 768px) {
     .page-hero {
-        padding: 120px 0 40px;
+        padding: 120px 0 60px;
     }
 
     .page-title {
