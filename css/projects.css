@@ -246,10 +246,9 @@
     color: var(--text-light);
     font-size: 0.95rem;
     margin-bottom: var(--space-md);
-    line-height: 1.6;
-    text-align: justify;
-    text-justify: inter-word;
-    hyphens: auto;
+    line-height: 1.7;
+    text-align: left;
+    hyphens: none;
 }
 
 .project-tech {
